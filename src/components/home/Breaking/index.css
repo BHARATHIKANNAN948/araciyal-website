@@ -1,0 +1,187 @@
+/* .breaking-news-container {
+    display: flex;
+    align-items: center;
+    background: #f3f7fb;
+    padding: 10px;
+    overflow: hidden;
+    width: 100%;
+    white-space: nowrap;
+}
+
+.breaking-news-label {
+    background: #dcebfd;
+    color: #000;
+    font-weight: bold;
+    padding: 10px 15px;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.breaking-news-text {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.breaking-news-text ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    animation: scrollNews 20s linear infinite;
+}
+
+.breaking-news-text li {
+    padding: 0 50px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+}
+
+@keyframes scrollNews {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+} */
+
+.breaking-news-container {
+  display: flex;
+  align-items: center;
+  background: #f3f7fb;
+  padding: 10px;
+  overflow: hidden;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.breaking-news-label {
+  background: #dcebfd;
+  color: #000;
+  font-weight: bold;
+  padding: 10px 15px;
+  margin-right: 10px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.breaking-news-text {
+  overflow: hidden;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.breaking-news-scroll-list {
+  display: inline-flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.breaking-news-scroll-list li {
+  padding: 0 50px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/*  */
+
+.card-img-main {
+    border: none !important;
+    border-radius: 0px !important;
+}
+
+.card-img-home {
+    object-fit: cover !important;
+    height: 100% !important;
+}
+
+.card-img-overlay {
+    text-align: left;
+}
+
+.card-title-home {
+    font-size: 12px;
+    font-weight: 600;
+}
+.card-title-home-1 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.card-title-span {
+    color: #c60001;
+}
+
+.card-text-home {
+    font-size: 15px;
+    font-weight: 700;
+}
+.card-text-home-1 {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.card-text-time {
+    font-size: 12px;
+    color: gray;
+}
+.card-text-time-1 {
+    font-size: 15px;
+    color: gray;
+}
+
+.card-img-main-1 {
+    border: none !important;
+    border-radius: 0px !important;
+}
+
+.breaking-card-img-main{
+    border-radius: 0px !important;
+    height: 150px;
+     background-size: cover;
+    background-position: start;
+}
+
+.breaking-btn{
+    border: 1px solid #c60001;
+    color: #c60001;
+    font-size: 15px;
+    font-weight: 700;
+    background-color: transparent;
+}
+
+.breaking-prev-btn{
+    font-size: 30px;
+    border: 3px solid white;
+    padding: 10px;
+}
+
+.breaking-prev-btn:hover{
+    border: 3px solid black;
+    color: black;
+}
+
+.card-text-home-5 {
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.card-text-home-m-carusoul{
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.no-data-class{
+    font-size: 20px;
+    font-weight: 700;
+}

@@ -1,0 +1,97 @@
+.trending-news-header{
+    font-size: 25px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.trending-news-header-underline{
+    border: 2px solid #c60001;
+    width: 50px;
+}
+
+.trending-card-title{
+    font-weight: 500;
+}
+
+.trending-card-text{
+  font-size: 12p3;
+    font-weight: 700;
+}
+
+
+/* Container for the card */
+  
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.296);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+    max-width: 800px;
+    width: 90%;
+  }
+  
+  .video-frame {
+    width: 100%;
+    height: 450px;
+  }
+  
+  .close-button {
+    position: absolute;
+    top: 0px;
+    right: -10px;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+  }
+ 
+.video-thumbnail {
+    position: relative;
+  }
+  
+  .play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    z-index: 1;
+    border-radius: 10px;
+    padding: 0px 10px;
+  }
+  
+  .play-button svg {
+    fill: white;
+  }
+
+  .trending-video-thumb {
+    width: 100%;  
+    height: 150px;  
+    object-fit: cover;
+  }
+  
+  .popup-close-btn:focus{
+    box-shadow: none !important;
+    outline: none !important;
+  }
+
+  .araciyal-popup-button-close{
+    border: 0;
+    background: linear-gradient(to bottom right, rgba(198, 0, 1, 255), black) !important;
+    padding: 5px 20px;
+    color: white;
+    border-radius: 5px;
+    font-weight: 600;
+  }

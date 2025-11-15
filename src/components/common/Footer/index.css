@@ -1,0 +1,64 @@
+.right-arrow-footer {
+    font-size: 12px;
+    margin-right: 5px;
+    color: rgb(203, 201, 201);
+}
+
+.footer-main-container {
+    background-color: #c60001;
+}
+
+.footer-last-foot {
+    background-color: #350b5f;
+    padding: 10px;
+    margin-bottom: -20px;
+}
+
+
+.mail-size-bg {
+    font-size: 20px;
+}
+
+.footer-gmail-link-go {
+    color: white !important;
+}
+
+.footer-copy-main{
+    text-align: right;
+}
+
+@media screen and (max-width: 900px) {
+    .footer-copy-main{
+        text-align: center;
+    }
+}
+
+
+.footer-copyrihts{
+    font-size: 15.6px;
+}
+
+.footer-line-main{
+    border: 1px solid white !important;
+}
+
+.footer-header-content{
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.footer-header-ul{
+    border: 2px solid white;
+    width: 70px;
+}
+
+.footer-col-3{
+    padding: 80px !important;
+}
+.footer-col-4{
+    padding: 70px !important;
+}
+
+.nav-item-alter-1:hover{
+    color: black !important;
+}

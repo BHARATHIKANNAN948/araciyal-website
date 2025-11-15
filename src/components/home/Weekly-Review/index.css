@@ -1,0 +1,23 @@
+.weekly-card-btn{
+    border: none;
+    background-color: transparent;
+    color: #c60001;
+}
+
+.weekly-header-tamil{
+    font-weight: 700;
+}
+
+.weekly-header-show{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.weekly-route-main{
+    text-decoration: none;
+    color: black;
+}
+
+.font-share{
+    font-size: 13px;
+}

@@ -1,0 +1,33 @@
+.category-search-bar{
+    border: 1px solid gray !important;
+    padding: 10px;
+    background-color: transparent;
+}
+
+.category-search-bar:focus{
+    border: 1px solid gray !important;
+
+}
+
+
+.truncate {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    position: relative;
+    cursor: pointer;
+}
+.truncate::after {
+    /* content: '...'; */
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    /* background: white; */
+    padding: 0 5px;
+}
+
+.route-livk-category{
+    text-decoration: none;
+    color: black;
+}

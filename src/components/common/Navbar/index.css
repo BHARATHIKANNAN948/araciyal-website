@@ -1,0 +1,43 @@
+.navbar-main-container{
+    background-color: #c60001;
+}
+
+.navbar-collapse{
+    flex-grow: 0.5 !important;
+}
+
+.nav-item-alter{
+    color: white !important;
+    font-weight: 600 !important;
+    cursor: pointer;
+}
+.nav-item-alter-1{
+    text-decoration: none !important;
+}
+
+.navbar-first-container{
+    background-color:black;
+    color: white;
+}
+
+.social-icon{
+    margin-right: 10px;
+    color: white;
+}
+
+.facebook-icon{
+    margin-left: 10px;
+}
+
+.nav-item-alter:hover{
+    color: black !important;
+}
+
+.navbar-logo{
+    height: 80px !important;
+}
+
+.nav-item-alter-1.active-black .nav-link {
+  color: black !important;
+  font-weight: bold;
+}
